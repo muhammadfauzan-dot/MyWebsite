@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>JTIK - Fauzan PTIK</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light text-dark">
+
+ <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="Home.html">Welcome to Fauzan's Website</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navJ"
+              aria-controls="navJ" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navJ">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="Home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="artikel.html">Artikel</a></li>
+          <li class="nav-item"><a class="nav-link " href="jadwal.html">Jadwal</a></li>
+          <li class="nav-item"><a class="nav-link" href="pendidikan.html">Pendidikan</a></li>
+          <li class="nav-item"><a class="nav-link" href="buku_tamu.html">Buku Tamu</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Content -->
+  <main class="container my-5">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h2 class="text-primary mb-3">Apa Itu JTIK?</h2>
+        <p class="mb-0" style="text-align: justify;">
+          Jurusan Teknik Informatika dan Komputer (JTIK) adalah salah satu jurusan yang berada di bawah Fakultas Teknik 
+          Universitas Negeri Makassar. Jurusan ini berfokus pada pengembangan ilmu pengetahuan dan keterampilan di bidang 
+          teknologi informasi, sistem komputer, dan penerapan teknologi digital dalam berbagai aspek kehidupan. 
+          Mahasiswa JTIK dibekali kemampuan untuk merancang, membangun, serta mengelola sistem berbasis komputer yang efisien, 
+          aman, dan bermanfaat bagi masyarakat. Bidang yang dipelajari meliputi pemrograman, rekayasa perangkat lunak, 
+          jaringan komputer, basis data, keamanan siber, serta kecerdasan buatan. Selain itu, mahasiswa juga didorong 
+          untuk berpikir kritis, kreatif, dan inovatif dalam menghadapi tantangan dunia digital yang terus berkembang. 
+          Lulusan JTIK diharapkan mampu menjadi tenaga profesional yang siap bersaing di dunia kerja, baik sebagai 
+          programmer, web developer, network engineer, data analyst, maupun technopreneur yang menciptakan solusi berbasis teknologi 
+          untuk meningkatkan kualitas hidup masyarakat di era industri 4.0 dan society 5.0.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-white py-3 mt-4">
+    <div class="container text-center">
+      <small>&copy; <span id="year1"></span> Muhammad Fauzan — All Rights Reserved.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>document.getElementById('year1').textContent = new Date().getFullYear();</script>
+</body>
+</html>

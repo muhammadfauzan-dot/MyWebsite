@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buku Tamu - Muhammad Fauzan</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light text-dark">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="Home.html">Welcome to Fauzan's Website</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="Home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="artikel.html">Artikel</a></li>
+          <li class="nav-item"><a class="nav-link" href="jadwal.html">Jadwal</a></li>
+          <li class="nav-item"><a class="nav-link" href="pendidikan.html">Pendidikan</a></li>
+          <li class="nav-item"><a class="nav-link active" href="buku-tamu.html">Buku Tamu</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Konten -->
+  <div class="container py-5">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h2 class="text-primary mb-4 text-center">Form Buku Tamu</h2>
+
+        <form>
+          <!-- Nama Lengkap -->
+          <div class="mb-3">
+            <label class="form-label fw-bold">Nama Lengkap:</label>
+            <input type="text" name="nama_lengkap" class="form-control" placeholder="Masukkan nama lengkap Anda" required>
+          </div>
+
+          <!-- Jenis Kelamin -->
+          <div class="mb-3">
+            <label class="form-label fw-bold">Jenis Kelamin:</label><br>
+            <div class="form-check form-check-inline">
+              <input type="radio" name="jenis_kelamin" id="laki" value="L" class="form-check-input" checked>
+              <label for="laki" class="form-check-label">Laki-laki</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input type="radio" name="jenis_kelamin" id="perempuan" value="P" class="form-check-input">
+              <label for="perempuan" class="form-check-label">Perempuan</label>
+            </div>
+          </div>
+
+          <!-- Alamat -->
+          <div class="mb-3">
+            <label class="form-label fw-bold">Alamat Tinggal:</label>
+            <input type="text" name="alamat" class="form-control" placeholder="Masukkan alamat Anda">
+          </div>
+
+          <!-- Email -->
+          <div class="mb-3">
+            <label class="form-label fw-bold">Email:</label>
+            <input type="email" name="email" class="form-control" placeholder="contoh@email.com">
+          </div>
+
+          <!-- Sosial Media -->
+          <div class="mb-3">
+            <label class="form-label fw-bold">Aktif di Sosial Media:</label><br>
+            <div class="form-check form-check-inline">
+              <input type="checkbox" name="facebook" id="fb" value="Ya" class="form-check-input" checked>
+              <label for="fb" class="form-check-label">Facebook</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input type="checkbox" name="twitter" id="tw" value="Ya" class="form-check-input">
+              <label for="tw" class="form-check-label">Twitter</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input type="checkbox" name="instagram" id="ig" value="Ya" class="form-check-input">
+              <label for="ig" class="form-check-label">Instagram</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input type="checkbox" name="path" id="ph" value="Ya" class="form-check-input">
+              <label for="ph" class="form-check-label">Path</label>
+            </div>
+          </div>
+
+          <!-- Mengetahui Web -->
+          <div class="mb-3">
+            <label class="form-label fw-bold">Mengetahui web ini dari:</label>
+            <select name="info" class="form-select">
+              <option selected disabled>-- Pilih --</option>
+              <option value="web">Web</option>
+              <option value="surat kabar">Surat Kabar</option>
+              <option value="teman kerabat">Teman/Kerabat</option>
+              <option value="browsing internet">Browsing Internet</option>
+            </select>
+          </div>
+
+          <!-- Pesan -->
+          <div class="mb-3">
+            <label class="form-label fw-bold">Pesan:</label>
+            <textarea name="pesan" rows="4" class="form-control" placeholder="Tulis pesan atau kesan Anda di sini..."></textarea>
+          </div>
+
+          <!-- Tombol Submit -->
+          <div class="text-center">
+            <button type="submit" class="btn btn-primary px-4">Kirim</button>
+            <button type="reset" class="btn btn-secondary px-4 ms-2">Reset</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-white text-center py-3 mt-5">
+    <small>&copy; <span id="year"></span>Muhammad Fauzan — All Rights Reserved..</small>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
